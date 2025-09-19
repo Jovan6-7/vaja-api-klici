@@ -9,15 +9,15 @@ for n in drzave:
     drz.append(n.get("name").get("official"))
 
 for d in drz:
-    c=requests.get(f"https://restcountries.com/v3.1/all?fields=name/{d}").json()
+    c=requests.get(f"https://restcountries.com/v3.1/name/{d}").json()
     print(c[0].get("capital"))
 
 # 1: Poišči državo z največ sosedi (borders)
 # Namig: Nekatere države so otoki in nimajo ključa "borders"!
 for c in drz:
-    c=requests.get(f"https://restcountries.com/v3.1/all?fields=name")
+    c=requests.get(f"https://restcountries.com/v3.1/name/{d}")
     print(c.get("borders"))
-    
+
 # 2: Poišči države kjer govorijo največ jezikov (languages)
 # Namig: Nekatere države nimajo ključa "languages"
 
