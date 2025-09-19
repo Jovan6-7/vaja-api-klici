@@ -14,9 +14,10 @@ for d in drz:
 
 # 1: Poišči državo z največ sosedi (borders)
 # Namig: Nekatere države so otoki in nimajo ključa "borders"!
-#for c in drz:
-    #b=requests.get(f"https://restcountries.com/v3.1/all?fields=name")
-    #print(c.get("borders"))
+for c in drz:
+    c=requests.get(f"https://restcountries.com/v3.1/all?fields=name")
+    print(c.get("borders"))
+    
 # 2: Poišči države kjer govorijo največ jezikov (languages)
 # Namig: Nekatere države nimajo ključa "languages"
 
